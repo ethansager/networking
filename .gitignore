@@ -1,0 +1,12 @@
+# Ignore RStudio files
+.Rproj.user/
+.Rhistory
+.RData
+
+# Ignore the xlsx file since it continas PII 
+.xlsx
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
